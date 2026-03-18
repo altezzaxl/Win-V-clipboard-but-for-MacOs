@@ -6,8 +6,9 @@
 на **Go + Cocoa/AppKit**, с palette-интерфейсом, глобальным хоткеем и приятным UX ✨
 
 </div>
-<img width="490" height="442" alt="Снимок экрана 2026-03-19 в 00 45 12" src="https://github.com/user-attachments/assets/a0fb843c-0014-4e98-a1d3-ebc12d000368" />
-
+<p align="center">
+<img width="490" height="442" alt="Screenshot" src="https://github.com/user-attachments/assets/a0fb843c-0014-4e98-a1d3-ebc12d000368"/>
+</p>
 ---
 
 Clipboard Manager — это маленькая, быстрая и предельно практичная утилита для **macOS**, которая живёт в фоне, следит за буфером обмена и по нажатию **Cmd+D** открывает компактную palette рядом с курсором.
